@@ -26,7 +26,7 @@ This is the site of programming Language. Every Learner can use it for there hel
 <h1 id="style1"><b>CLICK THE TASK WHICH YOU WANT TO LEARN 🥇  💯  🥇 </b></h1>
 <h2> <b>HTML & CSS</b> </h2>
 <h2> <b>C & C++</b></h2>
-<h2> <b>JAVA OOP(https://github.com/SHOWROV11981/OOP-Java)</b></h2>
+<h2> <b>JAVA OOP</h2>
 <h2> <b>ANDROID DEVELOPMENT</b></h2>
 <h2> <b>JAVA SCRIPT</b></h2>
 <h2> <b>ALL PROJECT</b></h2>
