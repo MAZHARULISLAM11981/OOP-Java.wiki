@@ -1,53 +1,36 @@
 
 <html>
-
 <head> 
-<title>   Site Title   </title>ite name
+<title><b>Programming Languages</b></title>
 <style> 
-.part11 { text-align:left;color:gray;font-size:20px }
+.part11 { text-align:left;color:gray;font-size:40px }
 #style1 { text-align:left;color:blue;font-size:18px }
 </style>
 </head>
 
 <body>
 <!—Paragraph 1st part-->
-<p style="text-align:left;color:gray;font-size:30px"> This Is My Paragraph This Is My Paragraph This Is My Paragraph This Is My Paragraph This Is My Paragraph This Is My Paragraph This Is My Paragraph This Is My Paragraph This Is My Paragraph This Is My Paragraph This Is My Paragraph This Is My Paragraph This Is My Paragraph This Is My Paragraph This Is My Paragraph This Is My Paragraph This Is My Paragraph This Is My Paragraph This Is My Paragraph This Is My Paragraph This Is My Paragraph This Is My Paragraph This Is My Paragraph This Is My Paragraph This Is My Paragraph This Is My Paragraph </p>
+<p style="text-align:left;color:gray;font-size:30px"> 
+
+
+
+
+</p>
 <!—Paragraph 1.1 part-->
-<p class="part11"> This Is My Paragraph This Is My Paragraph This Is My Paragraph This Is My Paragraph This Is My Paragraph This Is My Paragraph This Is My Paragraph This Is My Paragraph This Is My Paragraph This Is My Paragraph This Is My Paragraph This Is My Paragraph This Is My Paragraph This Is My Paragraph This Is My Paragraph This Is My Paragraph This Is My Paragraph This Is My Paragraph This Is My Paragraph This Is My Paragraph This Is My Paragraph This Is My Paragraph This Is My Paragraph This Is My Paragraph This Is My Paragraph This Is My Paragraph </p>
+<p class="part11"> 
+This is the site of programming Language. Every Learner can use it for there helping and solving there confusion. We have made some task about Programming Language. I hope, this site helping you for your programming (to get Basic to intermediate) Concept. Try to learning continue with daily practice, Take your 1st place in programming world.</p>
 
 <!—Paragraph 1.2 part-->
-<p id="style1"> This Is My Paragraph This Is My Paragraph This Is My Paragraph This Is My Paragraph This Is My Paragraph This Is My Paragraph This Is My Paragraph This Is My Paragraph This Is My Paragraph This Is My Paragraph This Is My Paragraph This Is My Paragraph This Is My Paragraph This Is My Paragraph This Is My Paragraph This Is My Paragraph This Is My Paragraph This Is My Paragraph This Is My Paragraph This Is My Paragraph This Is My Paragraph This Is My Paragraph This Is My Paragraph This Is My Paragraph This Is My Paragraph This Is My Paragraph </p>
+<p id="style11"><b>All The Best For Your Future Skills And All Competition In Your Life 👍  </b></p>
 
-<!—Paragraph 2nd part-->
-<p style="text-align:right;color:blue;font-size:20px"> This Is My Paragraph This Is My Paragraph This Is My Paragraph This Is My Paragraph This Is My Paragraph This Is My Paragraph This Is My Paragraph This Is My Paragraph This Is My Paragraph This Is My Paragraph This Is My Paragraph This Is My Paragraph This Is My Paragraph This Is My Paragraph <br/>
-This Is My Paragraph This Is My Paragraph This Is My Paragraph This Is My Paragraph This Is My Paragraph This Is My Paragraph This Is My Paragraph This Is My Paragraph This Is My Paragraph This Is My Paragraph This Is My Paragraph This Is My Paragraph </p>
+<h1 id="style1"><b>CLICK THE TASK WHICH YOU WANT TO LEARN 🥇  💯  🥇 </b></h1>
+<h2> <b>HTML & CSS</b> </h2>
+<h2> <b>C & C++</b></h2>
+<h2> <b>JAVA OOP</b></h2>
+<h2> <b>ANDROID DEVELOPMENT</b></h2>
+<h2> <b>JAVA SCRIPT</b></h2>
+<h2> <b>ALL PROJECT</b></h2>
+<h5 id="style1"><u>Next page</u></h5>
 
-<h1 id="style1"> Heading 1 Largest Heading </h1>
-<h2> <b> <i> <u> Heading 2</u> </i> </b> </h2>
-<h3> Heading 3 </h3>
-<h4> Heading 4 </h4>
-<h5> Heading 5 </h5>
-<h6> Heading 6 </h6>
-
-
-<!--Un oriented list-->
-<ul>    
-<li> List Style </li>
-<li> List Style </li>
-<li> List Style </li>
-<li> List Style </li>
-<li> List Style </li>
-</ul>
-
-<ol>
-<!-- One ordered list -->
-<li> 1.List Style </li>
-<li>2. List Style </li>
-<li>3. List Style </li>
-<li>4. List Style </li>
-<li> 5.List Style </li>
-</ol>
-<!--Create Hyper Link-->
-<a> Terget =”_blank” href=”www.goofle.com”>Click Here</a>To visit This Site
 </body>
 </html>
